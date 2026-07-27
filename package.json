@@ -5,8 +5,12 @@
   "license": "ISC",
   "author": "",
   "type": "commonjs",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo Node: && node native.js && echo Polyfill: && node polyfill.js"
+  },
+  "dependencies": {
+    "@formatjs/intl-datetimeformat": "^7.5.2",
+    "@formatjs/intl-getcanonicallocales": "^3.2.11",
+    "@formatjs/intl-locale": "^5.3.10"
   }
 }
